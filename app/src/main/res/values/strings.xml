@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">GeoQuiz</string>
+    <string name="question_1">Столиця Австралії — Канберра</string>
+    <string name="question_2">Річка Амазонка протікає через Африку</string>
+    <string name="question_3">Монблан — найвища гора Альп</string>
+    <string name="question_4">Японія розташована на Піренейському півострові</string>
+    <string name="question_5">Сахара — найбільша гаряча пустеля світу</string>
+    <string name="question_6">Дунай впадає у Чорне море</string>
+    <string name="question_7">Ватикан — найменша країна світу</string>
+    <string name="question_8">Тихий океан — найбільший океан на Землі</string>
+    <string name="question_9">Ніл — найдовша річка у світі</string>
+    <string name="question_10">Ісландія — острівна держава</string>
+    <string name="button_true">Це правда</string>
+    <string name="button_false">Це брехня</string>
+    <string name="button_next">Наступний</string>
+    <string name="button_prev">Попередній</string>
+    <string name="toast_true">Ви відповіли правильно!</string>
+    <string name="toast_false">Ви відповіли неправильно!</string>
+    <string name="score_text">Ваш рахунок: %1$d</string>
+</resources>
+
